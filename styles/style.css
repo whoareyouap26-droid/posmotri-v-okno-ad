@@ -9,6 +9,9 @@ html {
 }
 
 .page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   inline-size: 1200px;
   block-size: 100%;
   margin: auto;
@@ -50,12 +53,6 @@ ol {
   background-color: #D9D9D9;
 }
 
-.page {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
 .content {
   display: flex;
   align-items: flex-end;
@@ -95,7 +92,9 @@ ol {
   text-transform: uppercase;
 }
 
-.content__accent { color: #545050; }
+.content__accent {
+  color: #545050;
+}
 
 .content__list-container {
   position: relative;
@@ -103,16 +102,42 @@ ol {
   overflow: auto;
 }
 
-.content__list { display: flex; flex-direction: column; gap: 30px; }
-.content__list-item { padding: 2px 3px; }
-.content__card-link { display: block; color: inherit; text-decoration: none; }
-.content__card-link_current, .content__card-link:active { background-color: #545050; }
-.content__card-link:hover { text-decoration: underline; }
-.content__card-link:focus { outline: none; }
-.content__card-link:focus-visible { outline: 1px solid currentColor; }
+.content__list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.content__list-item {
+  padding: 2px 3px;
+}
+.content__card-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+.content__card-link_current, .content__card-link:active {
+  background-color: #545050;
+}
+.content__card-link:hover {
+  text-decoration: underline;
+}
+.content__card-link:focus {
+  outline: none;
+}
+.content__card-link:focus-visible {
+  outline: 1px solid currentColor;
+}
 
-.content__video-card { display: flex; align-items: flex-start; justify-content: space-between; gap: 5px; }
-.content__video-card-description-container { flex: 1; min-width: 0; }
+.content__video-card {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 5px;
+}
+.content__video-card-description-container {
+  flex: 1;
+  min-width: 0;
+}
 .content__video-card-title {
   margin-bottom: 6px;
   overflow: hidden;
@@ -124,22 +149,84 @@ ol {
   text-transform: uppercase;
   white-space: nowrap;
 }
-.content__video-card-description { font-size: 18px; line-height: 16.2px; }
-.content__video-card-thumbnail { display: block; width: 194px; height: 103px; object-fit: cover; object-position: center; flex-shrink: 0; }
+.content__video-card-description {
+  font-size: 18px;
+  line-height: 16.2px;
+}
+.content__video-card-thumbnail {
+  display: block;
+  width: 194px;
+  height: 103px;
+  object-fit: cover;
+  object-position: center;
+  flex-shrink: 0;
+}
 
-.search-form { display: flex; justify-content: space-between; align-items: flex-start; }
-.search-form__fieldset { border: 0; }
-.search-form__fieldset-title { margin-bottom: 5px; font-size: 18px; font-weight: 400; }
-.search-form__label { display: flex; align-items: center; width: fit-content; gap: 5px; }
-.search-form__textfield { width: 225px; padding: 0; border: 0; border-top: 1px solid currentColor; border-bottom: 1px solid currentColor; color: inherit; font: inherit; background: transparent; appearance: none; }
-.search-form__textfield::placeholder { color: rgb(255 255 255 / 70%); }
-.search-form__textfield:focus { outline: none; }
-.search-form__checkbox-list { display: flex; gap: 15px; }
-.search-form__pseudo-checkbox { display: inline-flex; width: 19px; height: 19px; border: 1px solid currentColor; padding: 1px; }
-.search-form__pseudo-checkbox::after { display: block; width: 100%; height: 100%; background-color: #fff; opacity: 0; content: ''; }
-.search-form__checkbox:checked + .search-form__pseudo-checkbox::after { opacity: 1; }
-.search-form__label:has(.search-form__checkbox):hover .search-form__label-text { text-decoration: underline; }
-.search-form__label:has(:focus-visible) { outline: 1px solid currentColor; outline-offset: 1px; }
+.search-form {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.search-form__fieldset {
+  border: 0;
+}
+.search-form__fieldset-title {
+  margin-bottom: 5px;
+  font-size: 18px;
+  font-weight: 400;
+}
+.search-form__label {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  gap: 5px;
+}
+.search-form__textfield {
+  width: 225px;
+  padding: 0;
+  border: 0;
+  border-top: 1px solid currentColor;
+  border-bottom: 1px solid currentColor;
+  color: inherit;
+  font: inherit;
+  background: transparent;
+  appearance: none;
+}
+.search-form__textfield::placeholder {
+  color: rgb(255 255 255 / 70%);
+}
+.search-form__textfield:focus {
+  outline: none;
+}
+.search-form__checkbox-list {
+  display: flex;
+  gap: 15px;
+}
+.search-form__pseudo-checkbox {
+  display: inline-flex;
+  width: 19px;
+  height: 19px;
+  border: 1px solid currentColor;
+  padding: 1px;
+}
+.search-form__pseudo-checkbox::after {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background-color: #fff;
+  opacity: 0;
+  content: '';
+}
+.search-form__checkbox:checked + .search-form__pseudo-checkbox::after {
+  opacity: 1;
+}
+.search-form__label:has(.search-form__checkbox):hover .search-form__label-text {
+  text-decoration: underline;
+}
+.search-form__label:has(:focus-visible) {
+  outline: 1px solid currentColor;
+  outline-offset: 1px;
+}
 
 .visually-hidden {
   position: absolute;
@@ -154,11 +241,35 @@ ol {
   border: 0;
 }
 
-.button { height: 34px; border: 1px solid currentColor; color: inherit; font: inherit; font-weight: 700; background: transparent; }
-.button:hover { text-decoration: underline; }
-.button:active { background-color: #545050; }
-.button:focus { outline: none; }
-.button:focus-visible { outline: 1px solid currentColor; outline-offset: 1px; }
-.search-form__submit-button { width: 194px; align-self: flex-end; }
-.more-button { width: calc(100% - 6px); margin: 30px 3px 2px; }
-.button, .search-form__label, .search-form__textfield, .content__card-link { cursor: pointer; }
+.button {
+  height: 34px;
+  border: 1px solid currentColor;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  background: transparent;
+}
+.button:hover {
+  text-decoration: underline;
+}
+.button:active {
+  background-color: #545050;
+}
+.button:focus {
+  outline: none;
+}
+.button:focus-visible {
+  outline: 1px solid currentColor;
+  outline-offset: 1px;
+}
+.search-form__submit-button {
+  width: 194px;
+  align-self: flex-end;
+}
+.more-button {
+  width: calc(100% - 6px);
+  margin: 30px 3px 2px;
+}
+.button, .search-form__label, .search-form__textfield, .content__card-link {
+  cursor: pointer;
+}
